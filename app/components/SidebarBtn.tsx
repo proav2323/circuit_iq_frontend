@@ -9,7 +9,7 @@ export default function SidebarBtn({
   onClick,
 }: {
   name: string;
-  Icon: LucideIcon;
+  Icon?: LucideIcon;
   activeRoute: string;
   onClick: () => void;
 }) {
@@ -20,10 +20,12 @@ export default function SidebarBtn({
   return (
     <div
       onClick={onClick}
-      className={`w-[98%] flex flex-row items-center justify-start cursor-pointer hover:bg-[var(--background)] transition-all ease-in-out duration-500 p-2 rounded-md transition-all duration-200 ${isActive ? "bg-[var(--secondary)]" : "bg-transparent"}`}
+      className={`flex flex-row items-center justify-start cursor-pointer hover:bg-[var(--background)] transition-all ease-in-out duration-500 p-2 rounded-md transition-all duration-200 ${isActive ? "bg-[var(--secondary)]" : Icon ? "bg-transparent" : "bg-[var(--card)]"}`}
     >
-      <Icon className="text-sm text-muted-foreground" size={20} />
-      <span className="ml-2 text-md">{name}</span>
+      {Icon ? (
+        <Icon className="text-sm text-muted-foreground" size={20} />
+      ) : null}
+      <span className={`text-md ${Icon ? "ml-2" : "ml-0"}`}>{name}</span>
     </div>
   );
 }
