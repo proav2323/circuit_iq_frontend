@@ -1,8 +1,10 @@
+"use client";
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Sidebar from "./components/Sidebar";
 import Navbar from "./components/Navbar";
+import { usePathname } from "next/navigation";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -14,12 +16,8 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-export const metadata: Metadata = {
-  title: "CircuitIq",
-  description: "evauluting circuit using ai",
-};
-
 export default function RootLayout({ children }: LayoutProps<"/">) {
+  const pathname = usePathname();
   return (
     <html
       lang="en"
@@ -27,7 +25,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <body className="min-h-full flex flex-row w-full">
         <Sidebar />
-        <div className="flex-1 ml-0 md:ml-[30vw] lg:ml-[25vw] xl:ml-[20vw] flex flex-col">
+        <div
+          className={`flex-1 ${pathname !== "/auth" ? "ml-0 md:ml-[30vw] lg:ml-[25vw] xl:ml-[20vw] flex flex-col" : "ml-0"}`}
+        >
           {children}
         </div>
       </body>

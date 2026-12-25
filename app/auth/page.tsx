@@ -1,4 +1,4 @@
-import Auth from "../pages/auth";
+import Auth from "../views/auth";
 
 export default function AuthPage() {
   return <Auth />;

@@ -3,9 +3,11 @@ import { File, FileSpreadsheet, Folder, LogOut, Upload } from "lucide-react";
 import Image from "next/image";
 import Logo from "@/public/logo.png";
 import SidebarBtn from "./SidebarBtn";
+import { usePathname } from "next/navigation";
 
 export default function Sidebar() {
-  return (
+  const pathname = usePathname();
+  return pathname !== "/auth" ? (
     <div className="hidden md:flex flex-col justify-between items-center md:w-[30vw] lg:w-[25vw] xl:w-[20vw] min-h-screen max-h-screen overflow-y-scroll scrollbar-none border-r bg-[var(--sidebar)] fixed top-0">
       {/* navigation */}
       <div className="flex flex-col w-[98%] gap-2 p-2">
@@ -67,5 +69,5 @@ export default function Sidebar() {
         </div>
       </div>
     </div>
-  );
+  ) : null;
 }
