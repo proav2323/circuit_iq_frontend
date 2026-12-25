@@ -1,8 +1,6 @@
-import Image from "next/image";
-import Navbar from "./components/Navbar";
-import { Plus } from "lucide-react";
+import { redirect } from "next/navigation";
 import HomePage from "./views/Home";
 
 export default function Home() {
-  return <HomePage />;
+  return redirect("/dashboard");
 }
