@@ -3,10 +3,11 @@ import { File, FileSpreadsheet, Folder, LogOut, Upload } from "lucide-react";
 import Image from "next/image";
 import Logo from "@/public/logo.png";
 import SidebarBtn from "./SidebarBtn";
-import { usePathname } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
 
 export default function Sidebar() {
   const pathname = usePathname();
+  const router = useRouter();
   return (
     <div className="hidden md:flex flex-col justify-between items-center md:w-[30vw] lg:w-[25vw] xl:w-[20vw] min-h-screen max-h-screen overflow-y-scroll scrollbar-none border-r bg-[var(--sidebar)] fixed top-0">
       {/* navigation */}
@@ -28,19 +29,19 @@ export default function Sidebar() {
             name="Projects"
             Icon={Folder}
             onClick={() => {}}
-            activeRoute="/"
+            activeRoute="/dashbaord"
           />
           <SidebarBtn
             name="Upload"
             Icon={Upload}
-            onClick={() => {}}
-            activeRoute="/upload"
+            onClick={() => router.push("/dashboard/upload")}
+            activeRoute="/dashboard/upload"
           />
           <SidebarBtn
             name="Reports"
             Icon={FileSpreadsheet}
             onClick={() => {}}
-            activeRoute="/reports"
+            activeRoute="/dashboard/reports"
           />
         </div>
       </div>
