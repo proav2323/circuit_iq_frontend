@@ -3,6 +3,7 @@
 import { Info, Send } from "lucide-react";
 import Navbar from "../components/Navbar";
 import { useState } from "react";
+import ImageCard from "../components/ImageCard";
 
 export default function Upload() {
   const [prompt, setPrompt] = useState<string>("");
@@ -34,7 +35,48 @@ export default function Upload() {
           <span className="w-full text-left font-bold text-lg">
             Circuits For Processing
           </span>
-          <div className="flex flex-row overflow-x-scroll overflow-y-hidden scrollbar-none h-[200px] w-[95%]"></div>
+          <div className="flex flex-row overflow-x-scroll overflow-y-hidden scrollbar-none h-[200px] w-[95%] gap-2">
+            <ImageCard
+              url={
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9jD5zDIaLYCTTcERMpf_4Mu72P_3EUtrQo05EZWgp5g&s=10"
+              }
+            />
+            <ImageCard
+              url={
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9jD5zDIaLYCTTcERMpf_4Mu72P_3EUtrQo05EZWgp5g&s=10"
+              }
+            />
+            <ImageCard
+              url={
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9jD5zDIaLYCTTcERMpf_4Mu72P_3EUtrQo05EZWgp5g&s=10"
+              }
+            />
+            <ImageCard
+              url={
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9jD5zDIaLYCTTcERMpf_4Mu72P_3EUtrQo05EZWgp5g&s=10"
+              }
+            />
+            <ImageCard
+              url={
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9jD5zDIaLYCTTcERMpf_4Mu72P_3EUtrQo05EZWgp5g&s=10"
+              }
+            />
+            <ImageCard
+              url={
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9jD5zDIaLYCTTcERMpf_4Mu72P_3EUtrQo05EZWgp5g&s=10"
+              }
+            />
+            <ImageCard
+              url={
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9jD5zDIaLYCTTcERMpf_4Mu72P_3EUtrQo05EZWgp5g&s=10"
+              }
+            />
+            <ImageCard
+              url={
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9jD5zDIaLYCTTcERMpf_4Mu72P_3EUtrQo05EZWgp5g&s=10"
+              }
+            />
+          </div>
           <div className="flex flex-row gap-[2px] w-full border-1 border-[var(--border)] bg-[var(--background)] items-center justify-center rounded-md p-2">
             <Info />
             <input
