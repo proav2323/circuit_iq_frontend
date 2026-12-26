@@ -1,4 +1,5 @@
 "use client";
+import { useEffect, useState } from "react";
 import { timeAgo } from "../utils";
 
 export default function ProjectCard({
@@ -14,6 +15,11 @@ export default function ProjectCard({
   updatedAt: string | Date;
   desc: string;
 }) {
+  const [timeAgoS, setTimeAgo] = useState("");
+
+  useEffect(() => {
+    setTimeAgo(timeAgo(updatedAt));
+  }, []);
   return (
     <div
       className="flex flex-col w-[280px] bg-[var(--card)] rounded-md gap-2 items-center justify-start cursor-pointer"
@@ -30,7 +36,7 @@ export default function ProjectCard({
       <div className="h-[3px] w-[95%] bg-[var(--input)]"></div>
       <div className="w-[95%] flex flex-row justify-between mb-2">
         <div></div>
-        <span className="text-sm">Updated {timeAgo(updatedAt)}</span>
+        <span className="text-sm">Updated {timeAgoS}</span>
       </div>
     </div>
   );
