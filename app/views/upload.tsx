@@ -80,7 +80,7 @@ export default function Upload() {
           <div className="flex flex-row gap-[2px] w-full border-1 border-[var(--border)] bg-[var(--background)] items-center justify-center rounded-md p-2">
             <Info />
             <input
-              type="email"
+              type="text"
               value={prompt}
               placeholder="How can we help you"
               className="p-2 flex-1 font-bold w-full rounded-md text-sm focus:outline-none outline-none bg-transparent"
