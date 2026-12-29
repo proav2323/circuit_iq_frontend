@@ -6,7 +6,6 @@ import SidebarBtn from "./SidebarBtn";
 import { usePathname, useRouter } from "next/navigation";
 
 export default function Sidebar() {
-  const pathname = usePathname();
   const router = useRouter();
   return (
     <div className="hidden md:flex flex-col justify-between items-center md:w-[30vw] lg:w-[25vw] xl:w-[20vw] min-h-screen max-h-screen overflow-y-scroll scrollbar-none border-r bg-[var(--sidebar)] fixed top-0">
