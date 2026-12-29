@@ -13,7 +13,6 @@ export default function SidebarBtn({
   activeRoute: string;
   onClick: () => void;
 }) {
-  const router = useRouter();
   const pathname = usePathname();
   const isActive = pathname === activeRoute;
 

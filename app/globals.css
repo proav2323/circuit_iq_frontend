@@ -10,6 +10,43 @@
    DARK MODE — DEFAULT
 ========================================= */
 
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.4;
+  }
+}
+
+.animate-skeleton {
+  background-color: #e2e5e7;
+  background-image: linear-gradient(
+    0deg,
+    rgba(28, 114, 4, 0) 0%,
+    rgba(255, 255, 255, 0.5) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  background-size: 200% 100%;
+  background-repeat: no-repeat;
+  animation: shimmer 1.5s infinite linear;
+}
+
+.animate-skeletonn {
+  background-color: var(--background);
+  background-repeat: no-repeat;
+}
+
 :root {
   color-scheme: dark;
 

@@ -28,7 +28,7 @@ export default function Sidebar() {
             name="Projects"
             Icon={Folder}
             onClick={() => {}}
-            activeRoute="/dashbaord"
+            activeRoute="/dashboard"
           />
           <SidebarBtn
             name="Upload"
