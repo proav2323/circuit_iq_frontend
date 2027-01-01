@@ -27,3 +27,5 @@ yarn-error.log*
 
 # freebuff workspace data
 .freebuff
+
+.env
