@@ -10,107 +10,70 @@
    DARK MODE — DEFAULT
 ========================================= */
 
-@keyframes shimmer {
-  0% {
-    background-position: -200% 0;
-  }
-  100% {
-    background-position: 200% 0;
-  }
-}
-
-@keyframes pulse {
-  0%,
-  100% {
-    opacity: 1;
-  }
-  50% {
-    opacity: 0.4;
-  }
-}
-
-.animate-skeleton {
-  background-color: #e2e5e7;
-  background-image: linear-gradient(
-    0deg,
-    rgba(28, 114, 4, 0) 0%,
-    rgba(255, 255, 255, 0.5) 50%,
-    rgba(255, 255, 255, 0) 100%
-  );
-  background-size: 200% 100%;
-  background-repeat: no-repeat;
-  animation: shimmer 1.5s infinite linear;
-}
-
-.animate-skeletonn {
-  background-color: var(--background);
-  background-repeat: no-repeat;
-}
-
 :root {
   color-scheme: dark;
 
   /* Background & Text */
-  --background: #09100c;
-  --foreground: #dde4dd;
+  --background: #09100C;
+  --foreground: #DDE4DD;
 
   /* Primary */
-  --primary: #4edea29f;
+  --primary: #4EDEA3;
   --primary-foreground: #003824;
 
   /* Secondary */
-  --secondary: #21523c;
-  --secondary-foreground: #91c4a8;
+  --secondary: #21523C;
+  --secondary-foreground: #91C4A8;
 
   /* Cards */
-  --card: #1a211d;
-  --card-foreground: #dde4dd;
+  --card: #1A211D;
+  --card-foreground: #DDE4DD;
 
   /* Popover */
-  --popover: #242c27;
-  --popover-foreground: #dde4dd;
+  --popover: #242C27;
+  --popover-foreground: #DDE4DD;
 
   /* Muted */
-  --muted: #161d19;
-  --muted-foreground: #bbcabf;
+  --muted: #161D19;
+  --muted-foreground: #BBCABF;
 
   /* Accent */
-  --accent: #21523c;
-  --accent-foreground: #91c4a8;
+  --accent: #21523C;
+  --accent-foreground: #91C4A8;
 
   /* Borders & Inputs */
-  --border: #86948a;
-  --input: #242c27;
-  --ring: #4edea3;
+  --border: #86948A;
+  --input: #242C27;
+  --ring: #4EDEA3;
 
   /* Error */
-  --destructive: #93000a;
-  --destructive-foreground: #ffdad6;
+  --destructive: #93000A;
+  --destructive-foreground: #FFDAD6;
 
   /* Surface Levels */
-  --surface-lowest: #09100c;
-  --surface-low: #161d19;
-  --surface-container: #1a211d;
-  --surface-high: #242c27;
+  --surface-lowest: #09100C;
+  --surface-low: #161D19;
+  --surface-container: #1A211D;
+  --surface-high: #242C27;
 
   /* Sidebar */
-  --sidebar: #161d19;
-  --sidebar-foreground: #dde4dd;
-  --sidebar-primary: #4edea3;
+  --sidebar: #161D19;
+  --sidebar-foreground: #DDE4DD;
+  --sidebar-primary: #4EDEA3;
   --sidebar-primary-foreground: #003824;
-  --sidebar-accent: #21523c;
-  --sidebar-accent-foreground: #91c4a8;
-  --sidebar-border: #242c27;
+  --sidebar-accent: #21523C;
+  --sidebar-accent-foreground: #91C4A8;
+  --sidebar-border: #242C27;
 
   /* Circuit Workspace */
-  --canvas: #09100c;
-  --canvas-grid: #242c27;
-  --wire: #4edea3;
-  --component: #dde4dd;
-  --node: #4edea3;
+  --canvas: #09100C;
+  --canvas-grid: #242C27;
+  --wire: #4EDEA3;
+  --component: #DDE4DD;
+  --node: #4EDEA3;
 
   /* AI */
-  --ai: #4edea3;
+  --ai: #4EDEA3;
   --ai-foreground: #003824;
 }
 
@@ -122,67 +85,67 @@
   color-scheme: light;
 
   /* Background & Text */
-  --background: #ffffff;
-  --foreground: #161d19;
+  --background: #FFFFFF;
+  --foreground: #161D19;
 
   /* Primary */
-  --primary: #006c49;
-  --primary-foreground: #ffffff;
+  --primary: #006C49;
+  --primary-foreground: #FFFFFF;
 
   /* Secondary */
-  --secondary: #b7ebce;
-  --secondary-foreground: #3c6c54;
+  --secondary: #B7EBCE;
+  --secondary-foreground: #3C6C54;
 
   /* Cards */
-  --card: #e8f0e9;
-  --card-foreground: #161d19;
+  --card: #E8F0E9;
+  --card-foreground: #161D19;
 
   /* Popover */
-  --popover: #e3eae3;
-  --popover-foreground: #161d19;
+  --popover: #E3EAE3;
+  --popover-foreground: #161D19;
 
   /* Muted */
-  --muted: #eef6ee;
-  --muted-foreground: #3c4a42;
+  --muted: #EEF6EE;
+  --muted-foreground: #3C4A42;
 
   /* Accent */
-  --accent: #b7ebce;
-  --accent-foreground: #3c6c54;
+  --accent: #B7EBCE;
+  --accent-foreground: #3C6C54;
 
   /* Borders & Inputs */
-  --border: #6c7a71;
-  --input: #e3eae3;
-  --ring: #006c49;
+  --border: #6C7A71;
+  --input: #E3EAE3;
+  --ring: #006C49;
 
   /* Error */
-  --destructive: #ffdad6;
-  --destructive-foreground: #93000a;
+  --destructive: #FFDAD6;
+  --destructive-foreground: #93000A;
 
   /* Surface Levels */
-  --surface-lowest: #ffffff;
-  --surface-low: #eef6ee;
-  --surface-container: #e8f0e9;
-  --surface-high: #e3eae3;
+  --surface-lowest: #FFFFFF;
+  --surface-low: #EEF6EE;
+  --surface-container: #E8F0E9;
+  --surface-high: #E3EAE3;
 
   /* Sidebar */
-  --sidebar: #eef6ee;
-  --sidebar-foreground: #161d19;
-  --sidebar-primary: #006c49;
-  --sidebar-primary-foreground: #ffffff;
-  --sidebar-accent: #b7ebce;
-  --sidebar-accent-foreground: #3c6c54;
-  --sidebar-border: #e3eae3;
+  --sidebar: #EEF6EE;
+  --sidebar-foreground: #161D19;
+  --sidebar-primary: #006C49;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #B7EBCE;
+  --sidebar-accent-foreground: #3C6C54;
+  --sidebar-border: #E3EAE3;
 
   /* Circuit Workspace */
-  --canvas: #ffffff;
-  --canvas-grid: #e3eae3;
-  --wire: #006c49;
-  --component: #161d19;
-  --node: #006c49;
+  --canvas: #FFFFFF;
+  --canvas-grid: #E3EAE3;
+  --wire: #006C49;
+  --component: #161D19;
+  --node: #006C49;
 
   /* AI */
-  --ai: #006c49;
-  --ai-foreground: #ffffff;
+  --ai: #006C49;
+  --ai-foreground: #FFFFFF;
 }
 
 /* =========================================
@@ -192,22 +155,22 @@
 
 :root {
   /* Success */
-  --success: #10b981;
+  --success: #10B981;
   --success-foreground: #003824;
 
   /* Info / Oscilloscope */
-  --info: #38bdf8;
-  --info-foreground: #082f49;
+  --info: #38BDF8;
+  --info-foreground: #082F49;
 
   /* Warning / ERC */
-  --warning: #f59e0b;
-  --warning-foreground: #451a03;
+  --warning: #F59E0B;
+  --warning-foreground: #451A03;
 
   /* Waveform Channels */
-  --waveform-ch1: #38bdf8;
-  --waveform-ch2: #10b981;
-  --waveform-ch3: #f59e0b;
-  --waveform-ch4: #f472b6;
+  --waveform-ch1: #38BDF8;
+  --waveform-ch2: #10B981;
+  --waveform-ch3: #F59E0B;
+  --waveform-ch4: #F472B6;
 }
 
 /* =========================================
@@ -313,8 +276,42 @@
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* =========================================
+   CIRCUITIQ UTILITIES
+========================================= */
+
+@utility grid-canvas {
+  background-image: linear-gradient(var(--canvas-grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--canvas-grid) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+@utility ai-gradient {
+  background: linear-gradient(135deg, var(--primary), var(--info));
+}
+
+@keyframes pulse-dot {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.35;
+  }
+}
+
+.pulse-dot {
+  animation: pulse-dot 1.6s ease-in-out infinite;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--surface-high);
+  border-radius: 8px;
 }
