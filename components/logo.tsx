@@ -13,8 +13,8 @@ export function Logo({
 }) {
   return (
     <Link href="/" className={cn("inline-flex items-center gap-2", className)}>
-      <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-primary text-primary-foreground">
-        <Image width={20} height={20} src={LogoImage} alt="logo image" />
+      <span className="flex h-8 w-8 items-center justify-center rounded-lg">
+        <Image width={32} height={32} src={LogoImage} alt="logo image" />
       </span>
       {withText && (
         <span className="text-lg font-bold tracking-tight">
