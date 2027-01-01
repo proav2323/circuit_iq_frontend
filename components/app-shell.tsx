@@ -4,7 +4,6 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 import {
-  FlaskConical,
   FolderKanban,
   LayoutDashboard,
   Menu,
@@ -21,9 +20,12 @@ import { cn } from "@/lib/utils";
 const nav = [
   { label: "Dashboard", href: "/dashboard", icon: LayoutDashboard },
   { label: "Projects", href: "/dashboard#projects", icon: FolderKanban },
-  { label: "Experiments", href: "/dashboard#projects", icon: FlaskConical },
-  { label: "Reports", href: "/projects/rc-low-pass-01?tab=report", icon: FileText },
-  { label: "Settings", href: "/dashboard#settings", icon: Settings },
+  {
+    label: "Reports",
+    href: "/projects/rc-low-pass-01?tab=report",
+    icon: FileText,
+  },
+  { label: "Settings", href: "", icon: Settings },
 ];
 
 export function AppShell({
@@ -117,7 +119,9 @@ export function AppShell({
                 {title}
               </h1>
               {subtitle && (
-                <p className="truncate text-xs text-muted-foreground">{subtitle}</p>
+                <p className="truncate text-xs text-muted-foreground">
+                  {subtitle}
+                </p>
               )}
             </div>
             <div className="flex items-center gap-2">
